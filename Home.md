@@ -7,4 +7,6 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 4. Gooey: `conda install -c conda-forge gooey
 `  
 # **example usage**  
-to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!
+to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
+# **example GUI**  
+![](https://github.com/olgatsiouri1996/bioinfo_gui_scripts/blob/master/gui_example.png)
