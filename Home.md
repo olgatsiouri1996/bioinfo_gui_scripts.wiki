@@ -4,8 +4,8 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 1. python3
 2. anaconda/miniconda
 3. biopython: `conda install biopython`  
-4. Gooey: `conda install -c conda-forge gooey
-`  
+4. Gooey: `conda install -c conda-forge gooey`      
+5. Pandas: `conda install -c anaconda pandas`
 # **example usage**  
 to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
 # **example GUI**  
