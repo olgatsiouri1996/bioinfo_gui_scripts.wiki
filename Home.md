@@ -14,4 +14,5 @@ to trasform any of the scripts to gui the only thing to do is to run: `python my
 I recommend creating aliases for the python scripts. To do this:  
 1. Open the bash_aliases file: `nano ~/.bash_aliases`  
 2. Type `alias my_favorite_script='python3 /path/to/my_favorite_script.py'`  
-3. close the file with Ctrl + X and type: `source ~/.bash_aliases`   
+3. close the file with Ctrl + X and type: `source ~/.bash_aliases`  
+4. type `my_favorite_script` on the terminal and press enter(return key) and a gui screen will pop up for you to use!!   
