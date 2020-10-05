@@ -15,5 +15,3 @@ I recommend creating aliases for the python scripts. To do this:
 1. Open the bash_aliases file: `nano ~/.bash_aliases`  
 2. Type `alias my_favorite_script='python3 /path/to/my_favorite_script.py'`  
 3. close the file with Ctrl + X and type: `source ~/.bash_aliases`   
-4. Finally type `my_favorite_script -h` to see how it works. If you want to run those scripts as a part of a  bash pipeline you can run the bash script 
-   interactively for example:     `bash -i pipeline.sh` 
