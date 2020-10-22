@@ -1,7 +1,7 @@
 # **bioinfo_gui_scripts**  
 python scripts that can be easily transformed to gui programs for wet lab scientists to use  
 # **depedences:**  
-1. python3
+1. python3.8
 2. anaconda/miniconda
 3. biopython: `conda install biopython`  
 4. Gooey: `conda install -c conda-forge gooey`      
