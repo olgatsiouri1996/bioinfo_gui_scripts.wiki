@@ -6,6 +6,8 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 3. biopython: `conda install biopython`  
 4. Gooey: `conda install -c conda-forge gooey`      
 5. Pandas: `conda install -c anaconda pandas`
+6. Matplotlib `conda install -c conda-forge matplotlib` (for jaccard_calculator_gui.py)  
+7. Matplotlib venn `conda install -c conda-forge matplotlib-venn` (for jaccard_calculator_gui.py)
 # **example usage**  
 to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
 # **example GUI**  
@@ -16,3 +18,5 @@ I recommend creating aliases for python scripts. To do this:
 2. Type `alias my_favorite_script='python3 /path/to/my_favorite_script.py'`  
 3. close the file with Ctrl + X and type: `source ~/.bash_aliases`  
 4. type `my_favorite_script` on the terminal and press enter(return key) and a gui screen will pop up for you to use!!   
+# **Contributors**  
+the `select_longest_isoform.py` script was re-writen from [bioinformatics.stackexchange](https://bioinformatics.stackexchange.com/questions/6705/how-can-i-extract-the-longest-n-isoforms-per-gene-from-a-fasta-file) and `extract_seqs_from_fasta.py` was retrieved without changes from [biostars](https://www.biostars.org/p/1709/). The `jaccard_calculator.py` was inspired by [sourmash](https://sourmash.readthedocs.io/en/latest/kmers-and-minhash.html)
