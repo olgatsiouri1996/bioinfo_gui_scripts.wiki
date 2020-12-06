@@ -8,6 +8,7 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 5. Pandas: `conda install -c anaconda pandas`
 6. Matplotlib `conda install -c conda-forge matplotlib` (for jaccard_calculator_gui.py)  
 7. Matplotlib venn `conda install -c conda-forge matplotlib-venn` (for jaccard_calculator_gui.py)
+8. xssp `conda install -c ostrokach-forge xssp` (for the `secondary_structure` scripts in `pdb_corner`)
 # **example usage**  
 to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
 # **example GUI**  
