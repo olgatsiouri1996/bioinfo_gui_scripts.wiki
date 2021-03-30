@@ -11,6 +11,7 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 8. xssp `conda install -c ostrokach-forge xssp` (for the `secondary_structure` scripts in `pdb_corner`)
 9. SynBioPython `pip install --user git+https://github.com/Global-Biofoundries-Alliance/SynBioPython`
 10. biopandas `conda install -c conda-forge biopandas`  (for`subset_pdb_by_chain_linux_gui.py` `subset_pdb_by_chain_windows_gui.py`) 
+11. [pyMUT](https://github.com/gerdos/pyMUT/blob/master/test/test.py) for `mutate_structure_gui.py` & `mutate_structure_with_library_gui.py`
 
 # **example usage**  
 to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
