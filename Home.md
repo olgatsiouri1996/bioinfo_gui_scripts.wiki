@@ -14,7 +14,8 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 11. dnachisel `pip install dnachisel`
 12. more-itertools `pip3 install more-itertools` 
 13. COG-translator `pip3 install COG-translator`
-14. pyfaidx `pip3 install pyfaidx` for `trim_fasta_by_coords_optimized_gui.py` & `trim_protein_by_coords_optimized_gui.py`
+14. pyfaidx `pip3 install pyfaidx` for `trim_fasta_by_coords_optimized_gui.py`,`trim_protein_by_coords_optimized_gui.py`,`trim_fasta_optimized_gui.py` &` fasta_to_header_gui.py`
+
 # **example usage**  
 to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
 # **example GUI**  
