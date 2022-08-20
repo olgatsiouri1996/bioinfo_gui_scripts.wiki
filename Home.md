@@ -1,7 +1,7 @@
 # **bioinfo_gui_scripts**  
 python scripts that can be easily transformed to gui programs for wet lab scientists to use  
 # **depedences:**  
-1. python3.8 or later
+1. python3.8 or later(python 3.10 for the py10 scripts)
 2. anaconda/miniconda
 3. biopython: `conda install biopython`  
 4. Gooey: `conda install -c conda-forge gooey`      
@@ -12,10 +12,10 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 9. biopandas `conda install -c conda-forge biopandas`  (for`subset_pdb_by_chain_linux_gui.py` `subset_pdb_by_chain_windows_gui.py`) 
 10. [pyMUT](https://github.com/gerdos/pyMUT) for `mutate_structure_gui.py` & `mutate_structure_with_library_gui.py`
 11. dnachisel `pip install dnachisel`
-12. more-itertools `pip3 install more-itertools` 
-13. COG-translator `pip3 install COG-translator`
-14. pyfaidx `pip3 install pyfaidx` for `trim_fasta_by_coords_optimized_gui.py`,`trim_protein_by_coords_optimized_gui.py`,`trim_fasta_optimized_gui.py` &` fasta_to_header_gui.py`
-
+12. more-itertools `pip install more-itertools` 
+13. COG-translator `pip install COG-translator`
+14. pyfaidx `pip install pyfaidx`
+15. pyfastx `pip install pyfastx`
 # **example usage**  
 to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
 # **example GUI**  
