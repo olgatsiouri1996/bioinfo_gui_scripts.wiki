@@ -15,7 +15,6 @@ python scripts that can be easily transformed to gui programs for wet lab scient
 12. more-itertools `pip install more-itertools` 
 13. COG-translator `pip install COG-translator`
 14. pyfaidx `pip install pyfaidx`
-15. pyfastx `pip install pyfastx`
 # **example usage**  
 to trasform any of the scripts to gui the only thing to do is to run: `python my_favorite_script.py` and a gui screen will pop up for you to use!!  
 # **example GUI**  
